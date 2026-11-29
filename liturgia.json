@@ -1,24 +1,28 @@
 {
-  "date": "2026-11-28",
-  "data_extenso": "28 de novembro de 2026",
-  "liturgia": "Sábado da 34ª Semana do Tempo Comum",
-  "cor": "Verde",
+  "date": "2026-11-29",
+  "data_extenso": "29 de novembro de 2026",
+  "liturgia": "1º Domingo do Advento",
+  "cor": "Roxo",
   "evangelho": {
-    "referencia": "Lc 21,34-36",
-    "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
-    "texto": "Naquele tempo, disse Jesus aos seus discípulos: 34“Tomai cuidado para que vossos corações não fiquem insensíveis por causa da gula, da embriaguez e das preocupações da vida e esse dia não caia de repente sobre vós; 35pois esse dia cairá como uma armadilha sobre todos os habitantes de toda a terra. 36Portanto, ficai atentos e orai a todo momento, a fim de terdes força para escapar de tudo o que deve acontecer e para ficardes em pé diante do Filho do Homem”."
+    "referencia": "Mc 13,33-37",
+    "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+    "texto": "Naquele tempo, disse Jesus aos seus discípulos: 33“Cuidado! Ficai atentos, porque não sabeis quando chegará o momento. 34É como um homem que, ao partir para o estrangeiro, deixou sua casa sob a responsabilidade de seus empregados, distribuindo a cada um sua tarefa. E mandou o porteiro ficar vigiando. 35Vigiai, portanto, porque não sabeis quando o dono da casa vem: à tarde, à meia-noite, de madrugada ou ao amanhecer. 36Para que não suceda que, vindo de repente, ele vos encontre dormindo. 37O que vos digo, digo a todos: vigiai!”"
   },
   "salmo": {
-    "referencia": "Sl 94(95)",
+    "referencia": "Sl 79(80)",
     "titulo": "",
-    "texto": "– Vinde, exultemos de alegria no Senhor, aclamemos o rochedo que nos salva! Ao seu encontro caminhemos com louvores, e com cantos de alegria o celebremos!\n– Na verdade, o Senhor é o grande Deus, o grande rei, muito maior que os deuses todos. Tem nas mãos as profundezas dos abismos, e as alturas das montanhas lhe pertencem; o mar é dele, pois foi ele quem o fez, e a terra firme suas mãos a modelaram.\n– Vinde, adoremos e prostremo-nos por terra, e ajoelhemos ante o Deus que nos criou! Porque ele é o nosso Deus, nosso pastor, e nós somos o seu povo e seu rebanho, as ovelhas que conduz com sua mão.",
-    "refrao": "Amém! Vem, ó Senhor Jesus! Amém!"
+    "texto": "– Ó pastor de Israel, prestai ouvidos. Vós que sobre os querubins vos assentais, aparecei cheio de glória e esplendor! Despertai vosso poder, ó nosso Deus, e vinde logo nos trazer a salvação!\n– Voltai-vos para nós, Deus do universo! Olhai dos altos céus e observai. Visitai a vossa vinha e protegei-a! Foi a vossa mão direita que a plantou; protegei-a, e ao rebento que firmastes!\n– Pousai a mão por sobre o vosso protegido, o filho do homem que escolhestes para vós! E nunca mais vos deixaremos, Senhor Deus! Dai-nos vida, e louvaremos vosso nome!",
+    "refrao": "Iluminai a vossa face sobre nós, convertei-nos, para que sejamos salvos!"
   },
   "primeira_leitura": {
-    "referencia": "Ap 22,1-7",
-    "titulo": "Leitura do livro do Apocalipse de São João",
-    "texto": "A mim, João, 1o anjo do Senhor mostrou-me um rio de água viva, o qual brilhava como cristal. O rio brotava do trono de Deus e do Cordeiro. 2No meio da praça, de cada lado do rio, estão plantadas árvores da vida; elas dão frutos doze vezes por ano; em cada mês elas dão fruto; suas folhas servem para curar as nações. 3Já não haverá maldição alguma. Na cidade estará o trono de Deus e do Cordeiro, e seus servos poderão prestar-lhe culto. 4Verão a sua face, e o seu nome estará sobre suas frontes. 5Não haverá mais noite: não se precisará mais da luz da lâmpada nem da luz do sol, porque o Senhor Deus vai brilhar sobre eles e eles reinarão para toda a eternidade. 6Então, o anjo disse-me: “Estas palavras são dignas de fé e verdadeiras, pois o Senhor, o Deus que inspira os profetas, enviou o seu anjo, para mostrar aos seus servos o que deve acontecer muito em breve. 7Eis que eu venho em breve. Feliz aquele que observa as palavras da profecia deste livro”."
+    "referencia": "Is 63,16-17.19; 64,2-7",
+    "titulo": "Leitura do livro do profeta Isaías",
+    "texto": "Senhor, tu és nosso pai, nosso redentor; eterno é o teu nome. 17Como nos deixaste andar longe de teus caminhos e endureceste nossos corações para não termos o teu temor? Por amor de teus servos, das tribos de tua herança, volta atrás. 19Ah! se rompesses os céus e descesses! As montanhas se desmanchariam diante de ti. 64,2Desceste, pois, e as montanhas se derreteram diante de ti. 3Nunca se ouviu dizer nem chegou aos ouvidos de ninguém, jamais olhos viram que um Deus, exceto tu, tenha feito tanto pelos que nele esperam. 4Vens ao encontro de quem pratica a justiça com alegria, de quem se lembra de ti em teus caminhos. Tu te irritaste, porque nós pecamos; é nos caminhos de outrora que seremos salvos. 5Todos nós nos tornamos imundície, e todas as nossas boas obras são como um pano sujo; murchamos todos como folhas, e nossas maldades empurram-nos como o vento. 6Não há quem invoque teu nome, quem se levante para encontrar-se contigo; escondeste de nós tua face e nos entregaste à mercê da nossa maldade. 7Assim mesmo, Senhor, tu és nosso pai, nós somos barro; tu, nosso oleiro, e nós todos, obra de tuas mãos."
   },
-  "segunda_leitura": null,
+  "segunda_leitura": {
+    "referencia": "1Cor 1,3-9",
+    "titulo": "Leitura da primeira carta de São Paulo aos Coríntios",
+    "texto": "Irmãos, 3para vós, graça e paz da parte de Deus, nosso Pai, e do Senhor Jesus Cristo. 4Dou graças a Deus sempre a vosso respeito, por causa da graça que Deus vos concedeu em Cristo Jesus: 5nele fostes enriquecidos em tudo, em toda palavra e em todo conhecimento, 6à medida que o testemunho sobre Cristo se confirmou entre vós. 7Assim, não tendes falta de nenhum dom, vós que aguardais a revelação do Senhor nosso, Jesus Cristo. 8É ele também que vos dará perseverança em vosso procedimento irrepreensível até o fim, até o dia de nosso Senhor, Jesus Cristo. 9Deus é fiel; por ele fostes chamados à comunhão com seu Filho, Jesus Cristo, Senhor nosso."
+  },
   "fonte": "https://liturgia.up.railway.app/v2/"
 }
