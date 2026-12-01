@@ -1,32 +1,32 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "oracao": {
-    "titulo": "Oração de alegria",
-    "texto": "Senhor, enche o meu coração de alegria. Não a alegria passageira do mundo, mas a alegria profunda que vem de Ti. Que eu seja uma pessoa alegre, espalhando essa alegria por onde passar.",
-    "reflexao": "A alegria cristã não depende das circunstâncias. É um fruto do Espírito Santo que brota de dentro para fora.",
-    "versiculo": "Filipenses 4,4 — Alegrai-vos sempre no Senhor. Repito: alegrai-vos!"
+    "titulo": "Oração de gratidão",
+    "texto": "Pai celestial, obrigado por mais um dia de vida. Obrigado pelas bênçãos visíveis e invisíveis, pelos desafios que me fortalecem e pelas alegrias que me renovam. Ensina-me a ser grato em todas as circunstâncias.",
+    "reflexao": "A gratidão é uma das formas mais poderosas de oração. Quando agradecemos, reconhecemos que tudo vem de Deus.",
+    "versiculo": "1 Tessalonicenses 5,18 — Em tudo dai graças, porque esta é a vontade de Deus em Cristo Jesus para convosco."
   },
   "santo": {
-    "nome": "São José Pignatelli",
-    "titulo": "Jesuíta",
-    "resumo": "Trabalhou pela restauração da Companhia de Jesus.",
-    "historia": "Trabalhou pela restauração da Companhia de Jesus.\n\nSão José Pignatelli é celebrado(a) neste dia pela Igreja Católica. Sua vida é um exemplo de fé, esperança e caridade que continua a inspirar fiéis em todo o mundo.\n\nA devoção a São José Pignatelli nos convida a refletir sobre o chamado à santidade presente na vida de cada cristão.",
-    "oracao": "Ó São José Pignatelli, rogai por nós e intercedei junto a Deus por todas as nossas intenções. Que o vosso exemplo de santidade nos inspire a viver com mais fé e amor. Amém."
+    "nome": "Santo Elói",
+    "titulo": "Bispo",
+    "resumo": "Ourives que se tornou bispo.",
+    "historia": "Ourives que se tornou bispo.\n\nSanto Elói é celebrado(a) neste dia pela Igreja Católica. Sua vida é um exemplo de fé, esperança e caridade que continua a inspirar fiéis em todo o mundo.\n\nA devoção a Santo Elói nos convida a refletir sobre o chamado à santidade presente na vida de cada cristão.",
+    "oracao": "Ó Santo Elói, rogai por nós e intercedei junto a Deus por todas as nossas intenções. Que o vosso exemplo de santidade nos inspire a viver com mais fé e amor. Amém."
   },
   "meta": {
     "oracao": {
-      "title": "Oração de alegria — Oração do Dia | Minuto da Oração",
-      "description": "Senhor, enche o meu coração de alegria. Não a alegria passageira do mundo, mas a alegria profunda que vem de Ti. Que eu seja uma pessoa alegre, espalhando...",
-      "og_title": "Oração de alegria",
+      "title": "Oração de gratidão — Oração do Dia | Minuto da Oração",
+      "description": "Pai celestial, obrigado por mais um dia de vida. Obrigado pelas bênçãos visíveis e invisíveis, pelos desafios que me fortalecem e pelas alegrias que me...",
+      "og_title": "Oração de gratidão",
       "url": "https://minutodaoracao.com.br/oracao-do-dia/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     "santo": {
-      "title": "São José Pignatelli — Santo do Dia | Minuto da Oração",
-      "description": "Trabalhou pela restauração da Companhia de Jesus.",
-      "og_title": "São José Pignatelli — Jesuíta",
+      "title": "Santo Elói — Santo do Dia | Minuto da Oração",
+      "description": "Ourives que se tornou bispo.",
+      "og_title": "Santo Elói — Bispo",
       "url": "https://minutodaoracao.com.br/santo-do-dia/",
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     }
   }
 }
