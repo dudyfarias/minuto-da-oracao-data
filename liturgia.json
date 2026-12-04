@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-02",
-  "data_extenso": "2 de dezembro de 2026",
-  "liturgia": "4ª feira da 1ª Semana do Advento",
+  "date": "2026-12-04",
+  "data_extenso": "4 de dezembro de 2026",
+  "liturgia": "6ª feira da 1ª Semana do Advento",
   "cor": "Roxo",
   "evangelho": {
-    "referencia": "Mt 15, 29-37",
+    "referencia": "Mt 9, 27-31",
     "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo Mateus",
-    "texto": "Naquele tempo, 29Jesus foi para as margens do mar da Galileia, subiu a montanha, e sentou-se. 30Numerosas multidões aproximaram-se dele, levando consigo coxos, aleijados, cegos, mudos, e muitos outros doentes. Então os colocaram aos pés de Jesus. E ele os curou. 31O povo ficou admirado, quando viu os mudos falando, os aleijados sendo curados, os coxos andando e os cegos enxergando. E glorificaram o Deus de Israel.32Jesus chamou seus discípulos e disse: “Tenho compaixão da multidão, porque já faz três dias que está comigo, e nada tem para comer. Não quero mandá-los embora com fome, para que não desmaiem pelo caminho”.33Os discípulos disseram: “Onde vamos buscar, neste deserto, tantos pães para saciar tão grande multidão?” 34Jesus perguntou: “Quantos pães tendes?” Eles responderam: “Sete, e alguns peixinhos”. 35E Jesus mandou que a multidão se sentasse pelo chão. 36Depois pegou os sete pães e os peixes, deu graças, partiu-os, e os dava aos discípulos, e os discípulos, às multidões. 37Todos comeram, e ficaram satisfeitos; e encheram sete cestos com os pedaços que sobraram."
+    "texto": "Naquele tempo, 27partindo Jesus, dois cegos o seguiram, gritando: “Tem piedade de nós, filho de Davi!” 28Quando Jesus entrou em casa, os cegos se aproximaram dele. Então Jesus perguntou-lhes: “Vós acreditais que eu posso fazer isso?”Eles responderam: “Sim, Senhor”. 29Então Jesus tocou nos olhos deles, dizendo: “Faça-se conforme a vossa fé”. 30E os olhos deles se abriram. Jesus os advertiu severamente: “Tomai cuidado para que ninguém fique sabendo”. 31Mas eles saíram, e espalharam sua fama por toda aquela região."
   },
   "salmo": {
-    "referencia": "Sl 22(23)",
+    "referencia": "Sl 26(27)",
     "titulo": "",
-    "texto": "— O Senhor é o pastor que me conduz; não me falta coisa alguma. Pelos prados e campinas verdejantes ele me leva a descansar. Para as águas repousantes me encaminha, e restaura as minhas forças.\n— Ele me guia no caminho mais seguro, pela honra do seu nome. Mesmo que eu passe pelo vale tenebroso, nenhum mal eu temerei. Estais comigo com bastão e com cajado, eles me dão a segurança!\n— Preparais à minha frente uma mesa, bem à vista do inimigo; com óleo vós ungis minha cabeça e o meu cálice transborda.\n— Felicidade e todo bem hão de seguir-me, por toda a minha vida; e, na casa do Senhor, habitarei pelos tempos infinitos",
-    "refrao": "Na casa do Senhor habitarei pelos tempos infinitos."
+    "texto": "— O Senhor é minha luz e salvação; de quem eu terei medo? O Senhor é a proteção da minha vida; perante quem eu tremerei? \n— Ao Senhor eu peço apenas uma coisa, e é só isto que eu desejo: habitar no santuário do Senhor por toda a minha vida; saborear a suavidade do Senhor e contemplá-lo no seu templo. \n— Sei que a bondade do Senhor eu hei de ver na terra dos viventes. Espera no Senhor e tem coragem, espera no Senhor!",
+    "refrao": "O Senhor é minha luz e salvação."
   },
   "primeira_leitura": {
-    "referencia": "Is 25, 6-10a",
+    "referencia": "Is 29, 17-24",
     "titulo": "Leitura do Livro do Profeta Isaías",
-    "texto": "Naquele dia, 6o Senhor dos exércitos dará neste monte, para todos os povos, um banquete de ricas iguarias, regado com vinho puro, servido de pratos deliciosos e dos mais finos vinhos. 7Ele removerá, neste monte, a ponta da cadeia que ligava todos os povos, a teia em que tinha envolvido todas as nações. 8O Senhor Deus eliminará para sempre a morte e enxugará as lágrimas de todas as faces e acabará com a desonra do seu povo em toda a terra; o Senhor o disse. 9Naquele dia, se dirá: “Este é o nosso Deus, esperamos nele, até que nos salvou; este é o Senhor, nele temos confiado: vamos alegrar-nos e exultar por nos ter salvo”. 10aE a mão do Senhor repousará sobre este monte."
+    "texto": "Assim fala o Senhor Deus: 17Dentro de pouco tempo, não se transformará o Líbano em jardim? E não poderá o jardim tornar-se floresta? 18Naquele dia, os surdos ouvirão as palavras do livro e os olhos dos cegos verão, no meio das trevas e das sombras. 19Os humildes aumentarão sua alegria no Senhor, e os mais pobres dos homens se rejubilarão no Santo de Israel; 20fracassou o prepotente, desapareceu o trapaceiro, e sucumbiram todos os malfeitores precoces, 21os que faziam os outros pecar por palavras, e armavam ciladas ao juiz à porta da cidade e atacavam o justo com palavras falsas. 22Isto diz o Senhor à casa de Jacó, ele que libertou Abraão: “Agora, Jacó não mais terá que envergonhar-se nem seu rosto terá que enrubescer; 23quando contemplarem as obras de minhas mãos, hão de honrar meu nome no meio do povo, honrarão o Santo de Jacó, e temerão o Deus de Israel; 24os homens de espírito inconstante conseguirão sabedoria e os maldizentes concordarão em aprender”."
   },
   "segunda_leitura": null,
   "fonte": "https://liturgia.up.railway.app/v2/"

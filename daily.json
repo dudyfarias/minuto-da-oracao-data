@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "oracao": {
-    "titulo": "Oração pela paz",
-    "texto": "Senhor da paz, em um mundo tão agitado e cheio de conflitos, concede-nos a Tua paz. Que ela comece em nossos corações e se espalhe para as nossas famílias, comunidades e nações.",
-    "reflexao": "A paz verdadeira não é a ausência de conflitos, mas a presença de Deus em meio às tempestades da vida.",
-    "versiculo": "João 14,27 — Deixo-vos a paz, a minha paz vos dou; não vo-la dou como o mundo a dá."
+    "titulo": "Oração de confiança",
+    "texto": "Senhor, quando o medo e a dúvida tentam dominar meu coração, lembra-me de que Tu estás no controle. Ajuda-me a confiar nos Teus planos, mesmo quando não consigo entendê-los.",
+    "reflexao": "Confiar em Deus não significa entender tudo, mas crer que Ele sabe o que faz, mesmo quando o caminho parece incerto.",
+    "versiculo": "Provérbios 3,5-6 — Confia no Senhor de todo o teu coração e não te estribes no teu próprio entendimento."
   },
   "santo": {
-    "nome": "Santa Bibiana",
-    "titulo": "Virgem e Mártir",
-    "resumo": "Jovem romana martirizada.",
-    "historia": "Jovem romana martirizada.\n\nSanta Bibiana é celebrado(a) neste dia pela Igreja Católica. Sua vida é um exemplo de fé, esperança e caridade que continua a inspirar fiéis em todo o mundo.\n\nA devoção a Santa Bibiana nos convida a refletir sobre o chamado à santidade presente na vida de cada cristão.",
-    "oracao": "Ó Santa Bibiana, rogai por nós e intercedei junto a Deus por todas as nossas intenções. Que o vosso exemplo de santidade nos inspire a viver com mais fé e amor. Amém."
+    "nome": "São João Damasceno",
+    "titulo": "Doutor da Igreja",
+    "resumo": "Defensor das imagens sagradas.",
+    "historia": "Defensor das imagens sagradas.\n\nSão João Damasceno é celebrado(a) neste dia pela Igreja Católica. Sua vida é um exemplo de fé, esperança e caridade que continua a inspirar fiéis em todo o mundo.\n\nA devoção a São João Damasceno nos convida a refletir sobre o chamado à santidade presente na vida de cada cristão.",
+    "oracao": "Ó São João Damasceno, rogai por nós e intercedei junto a Deus por todas as nossas intenções. Que o vosso exemplo de santidade nos inspire a viver com mais fé e amor. Amém."
   },
   "meta": {
     "oracao": {
-      "title": "Oração pela paz — Oração do Dia | Minuto da Oração",
-      "description": "Senhor da paz, em um mundo tão agitado e cheio de conflitos, concede-nos a Tua paz. Que ela comece em nossos corações e se espalhe para as nossas...",
-      "og_title": "Oração pela paz",
+      "title": "Oração de confiança — Oração do Dia | Minuto da Oração",
+      "description": "Senhor, quando o medo e a dúvida tentam dominar meu coração, lembra-me de que Tu estás no controle. Ajuda-me a confiar nos Teus planos, mesmo quando não...",
+      "og_title": "Oração de confiança",
       "url": "https://minutodaoracao.com.br/oracao-do-dia/",
-      "date": "2026-12-02"
+      "date": "2026-12-04"
     },
     "santo": {
-      "title": "Santa Bibiana — Santo do Dia | Minuto da Oração",
-      "description": "Jovem romana martirizada.",
-      "og_title": "Santa Bibiana — Virgem e Mártir",
+      "title": "São João Damasceno — Santo do Dia | Minuto da Oração",
+      "description": "Defensor das imagens sagradas.",
+      "og_title": "São João Damasceno — Doutor da Igreja",
       "url": "https://minutodaoracao.com.br/santo-do-dia/",
-      "date": "2026-12-02"
+      "date": "2026-12-04"
     }
   }
 }
