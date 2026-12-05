@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "oracao": {
-    "titulo": "Oração de confiança",
-    "texto": "Senhor, quando o medo e a dúvida tentam dominar meu coração, lembra-me de que Tu estás no controle. Ajuda-me a confiar nos Teus planos, mesmo quando não consigo entendê-los.",
-    "reflexao": "Confiar em Deus não significa entender tudo, mas crer que Ele sabe o que faz, mesmo quando o caminho parece incerto.",
-    "versiculo": "Provérbios 3,5-6 — Confia no Senhor de todo o teu coração e não te estribes no teu próprio entendimento."
+    "titulo": "Oração pelo trabalho",
+    "texto": "Senhor, abençoa o meu trabalho e o trabalho de todos que sustentam suas famílias com dignidade. Que cada esforço seja feito para a Tua glória e que eu encontre sentido naquilo que faço.",
+    "reflexao": "O trabalho é uma forma de participar da criação de Deus. Quando trabalhamos com amor, transformamos o mundo.",
+    "versiculo": "Colossenses 3,23 — Tudo quanto fizerdes, fazei-o de todo o coração, como para o Senhor e não para homens."
   },
   "santo": {
-    "nome": "São João Damasceno",
-    "titulo": "Doutor da Igreja",
-    "resumo": "Defensor das imagens sagradas.",
-    "historia": "Defensor das imagens sagradas.\n\nSão João Damasceno é celebrado(a) neste dia pela Igreja Católica. Sua vida é um exemplo de fé, esperança e caridade que continua a inspirar fiéis em todo o mundo.\n\nA devoção a São João Damasceno nos convida a refletir sobre o chamado à santidade presente na vida de cada cristão.",
-    "oracao": "Ó São João Damasceno, rogai por nós e intercedei junto a Deus por todas as nossas intenções. Que o vosso exemplo de santidade nos inspire a viver com mais fé e amor. Amém."
+    "nome": "São Sabas",
+    "titulo": "Abade",
+    "resumo": "Monge que fundou mosteiros na Palestina.",
+    "historia": "Monge que fundou mosteiros na Palestina.\n\nSão Sabas é celebrado(a) neste dia pela Igreja Católica. Sua vida é um exemplo de fé, esperança e caridade que continua a inspirar fiéis em todo o mundo.\n\nA devoção a São Sabas nos convida a refletir sobre o chamado à santidade presente na vida de cada cristão.",
+    "oracao": "Ó São Sabas, rogai por nós e intercedei junto a Deus por todas as nossas intenções. Que o vosso exemplo de santidade nos inspire a viver com mais fé e amor. Amém."
   },
   "meta": {
     "oracao": {
-      "title": "Oração de confiança — Oração do Dia | Minuto da Oração",
-      "description": "Senhor, quando o medo e a dúvida tentam dominar meu coração, lembra-me de que Tu estás no controle. Ajuda-me a confiar nos Teus planos, mesmo quando não...",
-      "og_title": "Oração de confiança",
+      "title": "Oração pelo trabalho — Oração do Dia | Minuto da Oração",
+      "description": "Senhor, abençoa o meu trabalho e o trabalho de todos que sustentam suas famílias com dignidade. Que cada esforço seja feito para a Tua glória e que eu...",
+      "og_title": "Oração pelo trabalho",
       "url": "https://minutodaoracao.com.br/oracao-do-dia/",
-      "date": "2026-12-04"
+      "date": "2026-12-05"
     },
     "santo": {
-      "title": "São João Damasceno — Santo do Dia | Minuto da Oração",
-      "description": "Defensor das imagens sagradas.",
-      "og_title": "São João Damasceno — Doutor da Igreja",
+      "title": "São Sabas — Santo do Dia | Minuto da Oração",
+      "description": "Monge que fundou mosteiros na Palestina.",
+      "og_title": "São Sabas — Abade",
       "url": "https://minutodaoracao.com.br/santo-do-dia/",
-      "date": "2026-12-04"
+      "date": "2026-12-05"
     }
   }
 }
