@@ -1,28 +1,24 @@
 {
-  "date": "2026-12-08",
-  "data_extenso": "8 de dezembro de 2026",
-  "liturgia": "Imaculada Conceição da Bem-aventurada Virgem Maria, Solenidade",
-  "cor": "Branco",
+  "date": "2026-12-09",
+  "data_extenso": "9 de dezembro de 2026",
+  "liturgia": "4ª feira da 2ª Semana do Advento",
+  "cor": "Roxo",
   "evangelho": {
-    "referencia": "Lc 1,26-38",
-    "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
-    "texto": "Naquele tempo, 26no sexto mês, o anjo Gabriel foi enviado por Deus a uma cidade da Galileia, chamada Nazaré, 27a uma virgem, prometida em casamento a um homem chamado José. Ele era descendente de Davi, e o nome da virgem era Maria. 28O anjo entrou onde ela estava e disse: “Alegra-te, cheia de graça, o Senhor está contigo!” 29Maria ficou perturbada com essas palavras e começou a pensar qual seria o significado da saudação. 30O anjo, então, disse-lhe: “Não tenhas medo, Maria, porque encontraste graça diante de Deus. 31Eis que conceberás e darás à luz um filho, a quem porás o nome de Jesus. 32Ele será grande, será chamado Filho do Altíssimo, e o Senhor Deus lhe dará o trono de seu pai Davi. 33Ele reinará para sempre sobre os descendentes de Jacó, e o seu reino não terá fim”. 34Maria perguntou ao anjo: “Como acontecerá isso se eu não conheço homem algum?” 35O anjo respondeu: “O Espírito virá sobre ti, e o poder do Altíssimo te cobrirá com sua sombra. Por isso, o menino que vai nascer será chamado santo, Filho de Deus. 36Também Isabel, tua parenta, concebeu um filho na velhice. Este já é o sexto mês daquela que era considerada estéril, 37porque para Deus nada é impossível”. 38Maria, então, disse: “Eis aqui a serva do Senhor; faça-se em mim segundo a tua palavra!” E o anjo retirou-se."
+    "referencia": "Mt 11,28-30",
+    "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+    "texto": "Naquele tempo, tomou Jesus a palavra e disse: 28″Vinde a mim todos vós que estais cansados e fatigados sob o peso dos vossos fardos, e eu vos darei descanso. 29Tomai sobre vós o meu jugo e aprendei de mim, porque sou manso e humilde de coração, e vós encontrareis descanso. 30Pois o meu jugo é suave e o meu fardo é leve”."
   },
   "salmo": {
-    "referencia": "Sl 97(98)",
+    "referencia": "Sl 102(103)",
     "titulo": "",
-    "texto": "– Cantai ao Senhor Deus um canto novo, porque ele fez prodígios! Sua mão e o seu braço forte e santo alcançaram-lhe a vitória.\n– O Senhor fez conhecer a salvação, e às nações, sua justiça; recordou o seu amor sempre fiel pela casa de Israel.\n– Os confins do universo contemplaram a salvação do nosso Deus. Aclamai o Senhor Deus, ó terra inteira, alegrai-vos e exultai!",
-    "refrao": "Cantai ao Senhor Deus um canto novo, porque ele fez prodígios!"
+    "texto": "– Bendize, ó minha alma, ao Senhor, e todo o meu ser, seu santo nome! Bendize, ó minha alma, ao Senhor, não te esqueças de nenhum de seus favores!\n– Pois ele te perdoa toda culpa e cura toda a tua enfermidade; da sepultura ele salva a tua vida e te cerca de carinho e compaixão.\n– O Senhor é indulgente, é favorável, é paciente, é bondoso e compassivo. Não nos trata como exigem nossas faltas nem nos pune em proporção às nossas culpas.",
+    "refrao": "Bendize, ó minha alma, ao Senhor."
   },
   "primeira_leitura": {
-    "referencia": "Gn 3,9-15.20",
-    "titulo": "Leitura do livro do Gênesis",
-    "texto": "O Senhor Deus chamou Adão, dizendo: “Onde estás?” 10E ele respondeu: “Ouvi tua voz no jardim e fiquei com medo, porque estava nu; e me escondi”. 11Disse-lhe o Senhor Deus: “E quem te disse que estavas nu? Então comeste da árvore de cujo fruto te proibi comer?” 12Adão disse: “A mulher que tu me deste por companheira, foi ela que me deu do fruto da árvore, e eu comi”. 13Disse o Senhor Deus à mulher: “Por que fizeste isso?” E a mulher respondeu: “A serpente enganou-me, e eu comi”. 14Então o Senhor Deus disse à serpente: “Porque fizeste isso, serás maldita entre todos os animais domésticos e todos os animais selvagens! Rastejarás sobre o ventre e comerás pó todos os dias da tua vida! 15Porei inimizade entre ti e a mulher, entre a tua descendência e a dela. Esta te ferirá a cabeça, e tu lhe ferirás o calcanhar”. 20E Adão chamou à sua mulher Eva, porque ela é a mãe de todos os viventes."
+    "referencia": "Is 40,25-31",
+    "titulo": "Leitura do livro do profeta Isaías",
+    "texto": "″Com quem haveis de me comparar, e a quem seria eu igual?”, fala o Santo. 26Levantai os olhos para o alto e vede: quem criou tudo isso? Aquele que expressa em números o exército das estrelas e a cada uma chama pelo nome: tal é a grandeza e força e poder de Deus, que nenhuma delas falta à chamada. 27Então, por que dizes, Jacó, e por que falas, Israel: “Minha vida ocultou-se da vista do Senhor e meu julgamento escapa ao do meu Deus”? 28Acaso ignoras ou não ouviste? O Senhor é o Deus eterno que criou os confins da terra; ele não falha nem se cansa, insondável é sua sabedoria; 29ele dá coragem ao desvalido e aumenta o vigor do mais fraco. 30Cansam-se as crianças e param, os jovens tropeçam e caem, 31mas os que esperam no Senhor renovam suas forças, criam asas como as águias, correm sem se cansar, caminham sem parar."
   },
-  "segunda_leitura": {
-    "referencia": "Ef 1,3-6.11-12",
-    "titulo": "Leitura da carta de São Paulo aos Efésios",
-    "texto": "Bendito seja Deus, Pai de nosso Senhor Jesus Cristo. Ele nos abençoou com toda a bênção do seu Espírito em virtude de nossa união com Cristo, no céu. 4Em Cristo, ele nos escolheu, antes da fundação do mundo, para que sejamos santos e irrepreensíveis sob o seu olhar, no amor. 5Ele nos predestinou para sermos seus filhos adotivos por intermédio de Jesus Cristo, conforme a decisão da sua vontade, 6para o louvor da sua glória e da graça com que ele nos cumulou no seu bem-amado. 11Nele também nós recebemos a nossa parte. Segundo o projeto daquele que conduz tudo conforme a decisão de sua vontade, nós fomos predestinados 12a sermos, para o louvor de sua glória, os que de antemão colocaram a sua esperança em Cristo."
-  },
+  "segunda_leitura": null,
   "fonte": "https://liturgia.up.railway.app/v2/"
 }
