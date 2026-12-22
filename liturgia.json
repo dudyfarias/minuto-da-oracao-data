@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-21",
-  "data_extenso": "21 de dezembro de 2026",
-  "liturgia": "2ª feira da 4ª Semana do Advento",
+  "date": "2026-12-22",
+  "data_extenso": "22 de dezembro de 2026",
+  "liturgia": "3ª feira da 4ª Semana do Advento",
   "cor": "Roxo",
   "evangelho": {
-    "referencia": "Lc 1,39-45",
-    "titulo": "Proclamação do evangelho de Jesus Cristo segundo Lucas",
-    "texto": "39Naqueles dias, Maria partiu para a região montanhosa, dirigindo-se, apressadamente, a uma cidade da Judeia. 40Entrou na casa de Zacarias e cumprimentou Isabel. 41Quando Isabel ouviu a saudação de Maria, a criança pulou no seu ventre, e Isabel ficou cheia do Espírito Santo. 42Com um grande grito, exclamou: “Bendita és tu entre as mulheres e bendito é o fruto do teu ventre! 43Como posso merecer que a mãe do meu Senhor me venha visitar? 44Logo que a tua saudação chegou aos meus ouvidos, a criança pulou de alegria no meu ventre. 45Bem-aventurada aquela que acreditou, porque será cumprido o que o Senhor lhe prometeu”."
+    "referencia": "Lc 1,46-56",
+    "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+    "texto": "Naquele tempo, 46Maria disse: “A minha alma engrandece o Senhor, 47e o meu espírito se alegra em Deus, meu salvador, 48porque olhou para a humildade de sua serva. Doravante todas as gerações me chamarão bem-aventurada, 49porque o Todo-poderoso fez grandes coisas em meu favor. O seu nome é santo, 50e sua misericórdia se estende, de geração em geração, a todos os que o temem. 51Ele mostrou a força de seu braço: dispersou os soberbos de coração. 52Derrubou do trono os poderosos e elevou os humildes. 53Encheu de bens os famintos e despediu os ricos de mãos vazias. 54Socorreu Israel, seu servo, lembrando-se de sua misericórdia, 55conforme prometera aos nossos pais, em favor de Abraão e de sua descendência para sempre”. 56Maria ficou três meses com Isabel; depois voltou para casa."
   },
   "salmo": {
-    "referencia": "Sl 32(33)",
+    "referencia": "Sl 1Sm 2",
     "titulo": "",
-    "texto": "– Dai graças ao Senhor ao som da harpa, na lira de dez cordas celebrai-o! Cantai para o Senhor um canto novo, com arte sustentai a louvação!\n– Mas os desígnios do Senhor são para sempre, e os pensamentos que ele traz no coração, de geração em geração, vão perdurar. Feliz o povo cujo Deus é o Senhor e a nação que escolheu por sua herança!\n– No Senhor nós esperamos confiantes, porque ele é nosso auxílio e proteção! Por isso o nosso coração se alegra nele, seu santo nome é nossa única esperança.",
-    "refrao": "R. Ó justos, alegrai-vos no Senhor! Cantai para o Senhor um canto novo!"
+    "texto": "– Exulta no Senhor meu coração, e se eleva a minha fronte no meu Deus. Minha boca desafia os meus rivais porque me alegro com a vossa salvação.\n– O arco dos fortes foi dobrado, foi quebrado, mas os fracos se vestiram de vigor. Os saciados se empregaram por um pão, mas os pobres e os famintos se fartaram. Muitas vezes deu à luz a que era estéril, mas a mãe de muitos filhos definhou.\n– É o Senhor quem dá a morte e dá a vida, faz descer à sepultura e faz voltar; é o Senhor quem faz o pobre e faz o rico, é o Senhor quem nos humilha e nos exalta.\n– O Senhor ergue do pó o homem fraco, e do lixo ele retira o indigente, para fazê-los assentar-se com os nobres num lugar de muita honra e distinção.",
+    "refrao": "Meu coração exultou no meu Senhor, salvador."
   },
   "primeira_leitura": {
-    "referencia": "Ct 2,8-14",
-    "titulo": "Leitura do livro do Cântico dos Cânticos",
-    "texto": "É a voz do meu amado! Eis que ele vem saltando pelos montes, pulando sobre as colinas. 9O meu amado parece uma gazela ou um cervo ainda novo. Eis que ele está de pé atrás de nossa parede, espiando pelas janelas, observando através das grades. 10O meu amado me fala, dizendo: “Levanta-te, minha amada, minha rola, formosa minha, e vem! 11O inverno já passou, as chuvas pararam e já se foram. 12No campo aparecem as flores, chegou o tempo das canções, a rola já faz ouvir seu canto em nossa terra. 13Da figueira brotam os primeiros frutos, soltam perfume as vinhas em flor. Levanta-te, minha amada, formosa minha, e vem! 14Minha rola, que moras nas fendas da rocha, no esconderijo escarpado, mostra-me teu rosto, deixa-me ouvir tua voz! Pois a tua voz é tão doce, e gracioso o teu semblante”."
+    "referencia": "1Sm 1,24-28",
+    "titulo": "Leitura do primeiro livro de Samuel",
+    "texto": "Naqueles dias, 24Ana, logo que o desmamou, levou consigo Samuel à casa do Senhor, em Silo, e mais um novilho de três anos, três arrobas de farinha e um odre de vinho. O menino, porém, era ainda uma criança. 25Depois de sacrificarem o novilho, apresentaram o menino a Eli. 26E Ana disse-lhe: “Ouve, meu senhor, por tua vida, eu sou a mulher que esteve aqui orando ao Senhor, na tua presença. 27Eis o menino por quem eu pedi, e o Senhor ouviu a minha súplica. 28Portanto, eu também o ofereço ao Senhor, a fim de que só a ele sirva em todos os dias da sua vida”. E adoraram o Senhor."
   },
   "segunda_leitura": null,
   "fonte": "https://liturgia.up.railway.app/v2/"
