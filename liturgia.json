@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-22",
-  "data_extenso": "22 de dezembro de 2026",
-  "liturgia": "3ª feira da 4ª Semana do Advento",
+  "date": "2026-12-23",
+  "data_extenso": "23 de dezembro de 2026",
+  "liturgia": "4ª feira da 4ª Semana do Advento",
   "cor": "Roxo",
   "evangelho": {
-    "referencia": "Lc 1,46-56",
+    "referencia": "Lc 1,57-66",
     "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
-    "texto": "Naquele tempo, 46Maria disse: “A minha alma engrandece o Senhor, 47e o meu espírito se alegra em Deus, meu salvador, 48porque olhou para a humildade de sua serva. Doravante todas as gerações me chamarão bem-aventurada, 49porque o Todo-poderoso fez grandes coisas em meu favor. O seu nome é santo, 50e sua misericórdia se estende, de geração em geração, a todos os que o temem. 51Ele mostrou a força de seu braço: dispersou os soberbos de coração. 52Derrubou do trono os poderosos e elevou os humildes. 53Encheu de bens os famintos e despediu os ricos de mãos vazias. 54Socorreu Israel, seu servo, lembrando-se de sua misericórdia, 55conforme prometera aos nossos pais, em favor de Abraão e de sua descendência para sempre”. 56Maria ficou três meses com Isabel; depois voltou para casa."
+    "texto": "57Completou-se o tempo da gravidez de Isabel, e ela deu à luz um filho. 58Os vizinhos e parentes ouviram dizer como o Senhor tinha sido misericordioso para com Isabel e alegraram-se com ela. 59No oitavo dia, foram circuncidar o menino, e queriam dar-lhe o nome de seu pai, Zacarias. 60A mãe, porém, disse: “Não! Ele vai chamar-se João”. 61Os outros disseram: “Não existe nenhum parente teu com esse nome!” 62Então fizeram sinais ao pai, perguntando como ele queria que o menino se chamasse. 63Zacarias pediu uma tabuinha e escreveu: “João é o seu nome”. 64No mesmo instante, a boca de Zacarias se abriu, sua língua se soltou e ele começou a louvar a Deus. 65Todos os vizinhos ficaram com medo, e a notícia espalhou-se por toda a região montanhosa da Judeia. 66E todos os que ouviam a notícia ficavam pensando: “O que virá a ser este menino?” De fato, a mão do Senhor estava com ele."
   },
   "salmo": {
-    "referencia": "Sl 1Sm 2",
+    "referencia": "Sl 24(25)",
     "titulo": "",
-    "texto": "– Exulta no Senhor meu coração, e se eleva a minha fronte no meu Deus. Minha boca desafia os meus rivais porque me alegro com a vossa salvação.\n– O arco dos fortes foi dobrado, foi quebrado, mas os fracos se vestiram de vigor. Os saciados se empregaram por um pão, mas os pobres e os famintos se fartaram. Muitas vezes deu à luz a que era estéril, mas a mãe de muitos filhos definhou.\n– É o Senhor quem dá a morte e dá a vida, faz descer à sepultura e faz voltar; é o Senhor quem faz o pobre e faz o rico, é o Senhor quem nos humilha e nos exalta.\n– O Senhor ergue do pó o homem fraco, e do lixo ele retira o indigente, para fazê-los assentar-se com os nobres num lugar de muita honra e distinção.",
-    "refrao": "Meu coração exultou no meu Senhor, salvador."
+    "texto": "– Mostrai-me, ó Senhor, vossos caminhos e fazei-me conhecer a vossa estrada! Vossa verdade me oriente e me conduza, porque sois o Deus da minha salvação!\n– O Senhor é piedade e retidão e reconduz ao bom caminho os pecadores. Ele dirige os humildes na justiça, e aos pobres ele ensina o seu caminho.\n– Verdade e amor são os caminhos do Senhor para quem guarda sua aliança e seus preceitos. O Senhor se torna íntimo aos que o temem e lhes dá a conhecer sua aliança.",
+    "refrao": "Levantai vossa cabeça e olhai, pois a vossa redenção se aproxima!"
   },
   "primeira_leitura": {
-    "referencia": "1Sm 1,24-28",
-    "titulo": "Leitura do primeiro livro de Samuel",
-    "texto": "Naqueles dias, 24Ana, logo que o desmamou, levou consigo Samuel à casa do Senhor, em Silo, e mais um novilho de três anos, três arrobas de farinha e um odre de vinho. O menino, porém, era ainda uma criança. 25Depois de sacrificarem o novilho, apresentaram o menino a Eli. 26E Ana disse-lhe: “Ouve, meu senhor, por tua vida, eu sou a mulher que esteve aqui orando ao Senhor, na tua presença. 27Eis o menino por quem eu pedi, e o Senhor ouviu a minha súplica. 28Portanto, eu também o ofereço ao Senhor, a fim de que só a ele sirva em todos os dias da sua vida”. E adoraram o Senhor."
+    "referencia": "Ml 3,1-4.23-24",
+    "titulo": "Leitura da profecia de Malaquias",
+    "texto": "Assim fala o Senhor Deus: 1“Eis que envio meu anjo, e ele há de preparar o caminho para mim; logo chegará ao seu templo o Dominador, que tentais encontrar, e o anjo da aliança, que desejais. Ei-lo que vem, diz o Senhor dos exércitos; 2e quem poderá fazer-lhe frente no dia de sua chegada? E quem poderá resistir-lhe quando ele aparecer? Ele é como o fogo da forja e como a barrela dos lavadeiros; 3e estará a postos, como para fazer derreter e purificar a prata: assim ele purificará os filhos de Levi e os refinará como ouro e como prata, e eles poderão assim fazer oferendas justas ao Senhor. 4Será então aceitável ao Senhor a oblação de Judá e de Jerusalém, como nos primeiros tempos e nos anos antigos. 23Eis que eu vos enviarei o profeta Elias, antes que venha o dia do Senhor, dia grande e terrível; 24o coração dos pais há de voltar-se para os filhos, e o coração dos filhos para seus pais, para que eu não intervenha, ferindo de maldição a vossa terra”."
   },
   "segunda_leitura": null,
   "fonte": "https://liturgia.up.railway.app/v2/"
