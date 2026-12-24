@@ -1,24 +1,28 @@
 {
-  "date": "2026-12-23",
-  "data_extenso": "23 de dezembro de 2026",
-  "liturgia": "4ª feira da 4ª Semana do Advento",
-  "cor": "Roxo",
+  "date": "2026-12-24",
+  "data_extenso": "24 de dezembro de 2026",
+  "liturgia": "Natal do Senhor (Missa da Noite)",
+  "cor": "Branco",
   "evangelho": {
-    "referencia": "Lc 1,57-66",
-    "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
-    "texto": "57Completou-se o tempo da gravidez de Isabel, e ela deu à luz um filho. 58Os vizinhos e parentes ouviram dizer como o Senhor tinha sido misericordioso para com Isabel e alegraram-se com ela. 59No oitavo dia, foram circuncidar o menino, e queriam dar-lhe o nome de seu pai, Zacarias. 60A mãe, porém, disse: “Não! Ele vai chamar-se João”. 61Os outros disseram: “Não existe nenhum parente teu com esse nome!” 62Então fizeram sinais ao pai, perguntando como ele queria que o menino se chamasse. 63Zacarias pediu uma tabuinha e escreveu: “João é o seu nome”. 64No mesmo instante, a boca de Zacarias se abriu, sua língua se soltou e ele começou a louvar a Deus. 65Todos os vizinhos ficaram com medo, e a notícia espalhou-se por toda a região montanhosa da Judeia. 66E todos os que ouviam a notícia ficavam pensando: “O que virá a ser este menino?” De fato, a mão do Senhor estava com ele."
+    "referencia": "Lc 2, 1-14",
+    "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo Lucas",
+    "texto": "Aconteceu que naqueles dias, César Augusto publicou um decreto, ordenando o recenseamento de toda a terra. 2Este primeiro recenseamento foi feito quando Quirino era governador da Síria.\n3Todos iam registrar-se cada um na sua cidade natal. 4Por ser da família e descendência de Davi, José subiu da cidade de Nazaré, na Galileia, até a cidade de Davi, chamada Belém, na Judeia, 5para registrar-se com Maria, sua esposa, que estava grávida. 6Enquanto estavam em Belém, completaram-se os dias para o parto, 7e Maria deu à luz o seu filho primogênito. Ela o enfaixou e o colocou na manjedoura, pois não havia lugar para eles na hospedaria.\n8Naquela região havia pastores que passavam a noite nos campos, tomando conta do seu rebanho. 9Um anjo do Senhor apareceu aos pastores, a glória do Senhor os envolveu em luz, e eles ficaram com muito medo. 10O anjo, porém, disse aos pastores: “Não tenhais medo! Eu vos anuncio uma grande alegria, que o será para todo o povo: 11Hoje, na cidade de Davi, nasceu para vós um Salvador, que é o Cristo Senhor. 12Isto vos servirá de sinal: Encontrareis um recém-nascido envolvido em faixas e deitado numa manjedoura”. 13E, de repente, juntou-se ao anjo uma multidão da corte celeste. Cantavam louvores a Deus, dizendo: 14“Glória a Deus no mais alto dos céus, e paz na terra aos homens por ele amados”."
   },
   "salmo": {
-    "referencia": "Sl 24(25)",
+    "referencia": "Sl 95(96)",
     "titulo": "",
-    "texto": "– Mostrai-me, ó Senhor, vossos caminhos e fazei-me conhecer a vossa estrada! Vossa verdade me oriente e me conduza, porque sois o Deus da minha salvação!\n– O Senhor é piedade e retidão e reconduz ao bom caminho os pecadores. Ele dirige os humildes na justiça, e aos pobres ele ensina o seu caminho.\n– Verdade e amor são os caminhos do Senhor para quem guarda sua aliança e seus preceitos. O Senhor se torna íntimo aos que o temem e lhes dá a conhecer sua aliança.",
-    "refrao": "Levantai vossa cabeça e olhai, pois a vossa redenção se aproxima!"
+    "texto": "— Cantai ao Senhor Deus um canto novo, cantai ao Senhor Deus, ó terra inteira! Cantai e bendizei seu santo nome!\n— Dia após dia anunciai sua salvação, manifestai a sua glória entre as nações, e entre os povos do universo seus prodígios!\n— O céu se rejubile e exulte a terra, aplauda o mar com o que vive em suas águas; os campos com seus frutos rejubilem e exultemas florestas e as matas.\n— Na presença do Senhor, pois ele vem, porque vem para julgar a terra inteira. Governará o mundo todo com justiça, e os povos julgará com lealdade.",
+    "refrao": "Hoje nasceu para nós o Salvador, que é Cristo, o Senhor."
   },
   "primeira_leitura": {
-    "referencia": "Ml 3,1-4.23-24",
-    "titulo": "Leitura da profecia de Malaquias",
-    "texto": "Assim fala o Senhor Deus: 1“Eis que envio meu anjo, e ele há de preparar o caminho para mim; logo chegará ao seu templo o Dominador, que tentais encontrar, e o anjo da aliança, que desejais. Ei-lo que vem, diz o Senhor dos exércitos; 2e quem poderá fazer-lhe frente no dia de sua chegada? E quem poderá resistir-lhe quando ele aparecer? Ele é como o fogo da forja e como a barrela dos lavadeiros; 3e estará a postos, como para fazer derreter e purificar a prata: assim ele purificará os filhos de Levi e os refinará como ouro e como prata, e eles poderão assim fazer oferendas justas ao Senhor. 4Será então aceitável ao Senhor a oblação de Judá e de Jerusalém, como nos primeiros tempos e nos anos antigos. 23Eis que eu vos enviarei o profeta Elias, antes que venha o dia do Senhor, dia grande e terrível; 24o coração dos pais há de voltar-se para os filhos, e o coração dos filhos para seus pais, para que eu não intervenha, ferindo de maldição a vossa terra”."
+    "referencia": "Is 9, 1-6",
+    "titulo": "Livro do Livro do Profeta Isaías",
+    "texto": "O povo, que andava na escuridão, viu uma grande luz; para os que habitavam nas sombras da morte, uma luz resplandeceu.\n2Fizeste crescer a alegria, e aumentaste a felicidade; todos se regozijam em tua presença, como alegres ceifeiros na colheita, ou como exaltados guerreiros ao dividirem os despojos. 3Pois o jugo que oprimia o povo — a carga sobre os ombros, o orgulho dos fiscais — tu os abateste como na jornada de Madiã.\n4Botas de tropa de assalto, trajes manchados de sangue, tudo será queimado e devorado pelas chamas.\n5Porque nasceu para nós um menino, foi-nos dado um filho; ele traz aos ombros a marca da realeza; o nome que lhe foi dado é: Conselheiro admirável, Deus forte, Pai dos tempos futuros, Príncipe da paz.\n6Grande será o seu reino e a paz não há de ter fim sobre o trono de Davi e sobre o seu reinado, que ele irá consolidar e confirmar em justiça e santidade, a partir de agora e para todo o sempre. O amor zeloso do Senhor dos exércitos há de realizar essas coisas."
   },
-  "segunda_leitura": null,
+  "segunda_leitura": {
+    "referencia": "Tt 2, 11-14",
+    "titulo": "Leitura da Carta de São Paulo a Tito",
+    "texto": "Caríssimo: 11A graça de Deus se manifestou trazendo salvação para todos os homens. 12Ela nos ensina a abandonar a impiedade e as paixões mundanas e a viver neste mundo com equilíbrio, justiça e piedade, 13aguardando a feliz esperança e a manifestação da glória do nosso grande Deus e Salvador, Jesus Cristo.\n14Ele se entregou por nós, para nos resgatar de toda maldade e purificar para si um povo que lhe pertença e que se dedique a praticar o bem."
+  },
   "fonte": "https://liturgia.up.railway.app/v2/"
 }
