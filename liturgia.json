@@ -1,28 +1,24 @@
 {
-  "date": "2026-12-25",
-  "data_extenso": "25 de dezembro de 2026",
-  "liturgia": "Natal de Nosso Senhor Jesus Cristo, Solenidade",
-  "cor": "Branco",
+  "date": "2026-12-26",
+  "data_extenso": "26 de dezembro de 2026",
+  "liturgia": "Santo Estêvão, protomártir, Festa",
+  "cor": "Vermelho",
   "evangelho": {
-    "referencia": "Jo 1, 1-18",
-    "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo João",
-    "texto": "No princípio era a Palavra, e a Palavra estava com Deus; e a Palavra era Deus. 2No princípio estava ela com Deus. 3Tudo foi feito por ela, e sem ela nada se fez de tudo que foi feito. 4Nela estava a vida, e a vida era a luz dos homens. 5E a luz brilha nas trevas, e as trevas não conseguiram dominá-la. 6Surgiu um homem enviado por Deus; seu nome era João. 7Ele veio como testemunha, para dar testemunho da luz, para que todos chegassem à fé por meio dele. 8Ele não era a luz, mas veio para dar testemunho da luz: 9daquele que era a luz de verdade, que, vindo ao mundo, ilumina todo ser humano. 10A Palavra estava no mundo — e o mundo foi feito por meio dela — mas o mundo não quis conhecê-la. 11Veio para o que era seu, e os seus não a acolheram. 12Mas, a todos que a receberam, deu-lhes capacidade de se tornarem filhos de Deus, isto é, aos que acreditam em seu nome, 13pois estes não nasceram do sangue nem da vontade da carne nem da vontade do varão, mas de Deus mesmo. 14E a Palavra se fez carne e habitou entre nós. E nós contemplamos a sua glória, glória que recebe do Pai como Filho unigênito, cheio de graça e de verdade. 15Dele, João dá testemunho, clamando: “Este é aquele de quem eu disse: O que vem depois de mim passou à minha frente, porque ele existia antes de mim”. 16De sua plenitude todos nós recebemos graça por graça. 17Pois por meio de Moisés foi dada a Lei, mas a graça e a verdade nos chegaram através de Jesus Cristo. 18A Deus, ninguém jamais viu. Mas o Unigênito de Deus, que está na intimidade do Pai, ele no-lo deu a conhecer."
+    "referencia": "Mt 10, 17-22",
+    "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo Mateus",
+    "texto": "Naquele tempo, disse Jesus aos seus apóstolos: 17“Cuidado com os homens, porque eles vos entregarão aos tribunais e vos açoitarão nas suas sinagogas. 18Vós sereis levados diante de governadores e reis, por minha causa, para dar testemunho diante deles e das nações. 19Quando vos entregarem, não fiqueis preocupados como falar ou o que dizer. Então naquele momento vos será indicado o que deveis dizer. 20Com efeito, não sereis vós que havereis de falar, mas sim o Espírito do vosso Pai é que falará através de vós. 21O irmão entregará à morte o próprio irmão; o pai entregará o filho; os filhos se levantarão contra seus pais, e os matarão. 22Vós sereis odiados por todos, por causa do meu nome. Mas quem perseverar até o fim, esse será salvo."
   },
   "salmo": {
-    "referencia": "Sl 97(98)",
+    "referencia": "Sl 30(31)",
     "titulo": "",
-    "texto": "— Cantai ao Senhor Deus um canto novo, porque ele fez prodígios! Sua mão e o seu braço forte e santo alcançaram-lhe a vitória.\n— O Senhor fez conhecer a salvação, e às nações, sua justiça; recordou o seu amor sempre fiel pela casa de Israel.\n— Os confins do universo contemplaram a salvação do nosso Deus. Aclamai o Senhor Deus, ó terra inteira, alegrai-vos e exultai!\n— Cantai salmos ao Senhor ao som da harpa e da cítara suave! Aclamai, com os clarins e as trombetas, ao Senhor, o nosso Rei!",
-    "refrao": "Os confins do universo contemplaram a salvação do nosso Deus."
+    "texto": "— Sede uma rocha protetora para mim, um abrigo bem seguro que me salve! Sim, sois vós a minha rocha e fortaleza; por vossa honra orientai-me e conduzi-me! \n— Em vossas mãos, Senhor, entrego o meu espírito, porque vós me salvareis, ó Deus fiel. Vosso amor me faz saltar de alegria, pois olhastes para as minhas aflições. \n— Eu entrego em vossas mãos o meu destino; libertai-me do inimigo e do opressor! Mostrai serena a vossa face ao vosso servo, e salvai-me pela vossa compaixão!",
+    "refrao": "Em vossas mãos, Senhor, entrego o meu espírito."
   },
   "primeira_leitura": {
-    "referencia": "Is 52, 7-10",
-    "titulo": "Livro do Livro do Profeta Isaías",
-    "texto": "Como são belos, andando sobre os montes, os pés de quem anuncia e prega a paz, de quem anuncia o bem e prega a salvação, e diz a Sião: “Reina teu Deus!” 8Ouve-se a voz de teus vigias, eles levantam a voz, estão exultantes de alegria, sabem que verão com os próprios olhos o Senhor voltar a Sião. 9Alegrai-vos e exultai ao mesmo tempo, ó ruínas de Jerusalém, o Senhor consolou seu povo e resgatou Jerusalém.\n10O Senhor desnudou seu santo braço aos olhos de todas as nações; todos os confins da terra hão de ver a salvação que vem do nosso Deus."
+    "referencia": "At 6, 8-10; 7, 54-59",
+    "titulo": "Leitura dos Atos dos Apóstolos",
+    "texto": "8Naqueles dias, Estêvão, cheio de graça e poder, fazia prodígios e grandes sinais entre o povo. 9Mas alguns membros da chamada Sinagoga dos Libertos, junto com cirenenses e alexandrinos, e alguns da Cilícia e da Ásia, começaram a discutir com Estêvão. 10Porém, não conseguiam resistir à sabedoria e ao Espírito com que ele falava. 7, 54Ao ouvir essas palavras, eles ficaram enfurecidos e rangeram os dentes contra Estêvão. 55Estêvão, cheio do Espírito Santo, olhou para o céu e viu a glória de Deus e Jesus, de pé, à direita de Deus. 56E disse: “Estou vendo o céu aberto, e o Filho do Homem, de pé, à direita de Deus”. 57Mas eles, dando grandes gritos e, tapando os ouvidos, avançaram todos juntos contra Estêvão; 58arrastaram-no para fora da cidade e começaram a apedrejá-lo. As testemunhas deixaram suas vestes aos pés de um jovem, chamado Saulo. 59Enquanto o apedrejavam, Estêvão clamou dizendo: “Senhor Jesus, acolhe o meu espírito”."
   },
-  "segunda_leitura": {
-    "referencia": "Hb 1, 1-6",
-    "titulo": "Leitura da Carta aos Hebreus",
-    "texto": "Muitas vezes e de muitos modos falou Deus outrora aos nossos pais, pelos profetas; 2nestes dias, que são os últimos, ele nos falou por meio do Filho, a quem ele constituiu herdeiro de todas as coisas e pelo qual também ele criou o universo.\n3Este é o esplendor da glória do Pai, a expressão do seu ser. Ele sustenta o universo com o poder de sua palavra. Tendo feito a purificação dos pecados, ele sentou-se à direita da majestade divina, nas alturas. 4Ele foi colocado tanto acima dos anjos quanto o nome que ele herdou supera o nome deles.\n5De fato, a qual dos anjos Deus disse alguma vez: “Tu és o meu Filho, eu hoje te gerei?” Ou ainda: “Eu serei para ele um Pai e ele será para mim um filho?” 6Mas, quando faz entrar o Primogênito no mundo, Deus diz: “Todos os anjos devem adorá-lo!”"
-  },
+  "segunda_leitura": null,
   "fonte": "https://liturgia.up.railway.app/v2/"
 }
