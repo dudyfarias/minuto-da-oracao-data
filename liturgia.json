@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-29",
-  "data_extenso": "29 de dezembro de 2026",
-  "liturgia": "5º Dia na Oitava de Natal",
+  "date": "2026-12-30",
+  "data_extenso": "30 de dezembro de 2026",
+  "liturgia": "6º Dia na Oitava de Natal",
   "cor": "Branco",
   "evangelho": {
-    "referencia": "Lc 2,22-35",
-    "titulo": "Proclamação do evangelho de Jesus Cristo segundo Lucas",
-    "texto": "22Quando se completaram os dias para a purificação da mãe e do filho, conforme a lei de Moisés, Maria e José levaram Jesus a Jerusalém a fim de apresentá-lo ao Senhor. 23Conforme está escrito na lei do Senhor: “Todo primogênito do sexo masculino deve ser consagrado ao Senhor”. 24Foram também oferecer o sacrifício – um par de rolas ou dois pombinhos –, como está ordenado na lei do Senhor. 25Em Jerusalém havia um homem chamado Simeão, o qual era justo e piedoso e esperava a consolação do povo de Israel. O Espírito Santo estava com ele 26e lhe havia anunciado que não morreria antes de ver o Messias que vem do Senhor. 27Movido pelo Espírito, Simeão veio ao templo. Quando os pais trouxeram o menino Jesus para cumprir o que a lei ordenava, 28Simeão tomou o menino nos braços e bendisse a Deus: 29“Agora, Senhor, conforme a tua promessa, podes deixar teu servo partir em paz; 30porque meus olhos viram a tua salvação, 31que preparaste diante de todos os povos: 32luz para iluminar as nações e glória do teu povo Israel”. 33O pai e a mãe de Jesus estavam admirados com o que diziam a respeito dele. 34Simeão os abençoou e disse a Maria, a mãe de Jesus: “Este menino vai ser causa tanto de queda como de reerguimento para muitos em Israel. Ele será um sinal de contradição. 35Assim serão revelados os pensamentos de muitos corações. Quanto a ti, uma espada te traspassará a alma”."
+    "referencia": "Lc 2, 36-40",
+    "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo Lucas",
+    "texto": "Naquele tempo, 36havia também uma profetisa, chamada Ana, filha de Fanuel, da tribo de Aser. Era de idade muito avançada; quando jovem, tinha sido casada e vivera sete anos com o marido. 37Depois ficara viúva, e agora já estava com oitenta e quatro anos. Não saía do Templo, dia e noite servindo a Deus com jejuns e orações. 38Ana chegou nesse momento e pôs-se a louvar a Deus e a falar do menino a todos os que esperavam a libertação de Jerusalém. 39Depois de cumprirem tudo, conforme a Lei do Senhor, voltaram à Galileia, para Nazaré, sua cidade. 40O menino crescia e tornava-se forte, cheio de sabedoria; e a graça de Deus estava com ele."
   },
   "salmo": {
     "referencia": "Sl 95(96)",
     "titulo": "",
-    "texto": "– Cantai ao Senhor Deus um canto novo, cantai ao Senhor Deus, ó terra inteira! Cantai e bendizei seu santo nome!\n– Dia após dia anunciai sua salvação, manifestai a sua glória entre as nações e, entre os povos do universo, seus prodígios!\n– Foi o Senhor e nosso Deus quem fez os céus: diante dele vão a glória e a majestade, e o seu templo, que beleza e esplendor!",
+    "texto": "— Ó família das nações, dai ao Senhor, ó nações, dai ao Senhor poder e glória, dai-lhe a glória que é devida ao seu nome!\n— Oferecei um sacrifício nos seus átrios, adorai-o no esplendor da santidade, terra inteira, estremecei diante dele!\n— Publicai entre as nações: “Reina o Senhor!” Ele firmou o universo inabalável, e os povos ele julga com justiça.",
     "refrao": "O céu se rejubile e exulte a terra!"
   },
   "primeira_leitura": {
-    "referencia": "1Jo 2,3-11",
-    "titulo": "Leitura da primeira carta de são João",
-    "texto": "Caríssimos, 3para saber que conhecemos Jesus, vejamos se guardamos os seus mandamentos. 4Quem diz: “Eu conheço a Deus”, mas não guarda os seus mandamentos, é mentiroso, e a verdade não está nele. 5Naquele, porém, que guarda a sua palavra, o amor de Deus é plenamente realizado. O critério para saber se estamos com Jesus é este: 6quem diz que permanece nele deve também proceder como ele procedeu. 7Caríssimos, não vos comunico um mandamento novo, mas um mandamento antigo, que recebestes desde o início; este mandamento antigo é a palavra que ouvistes. 8No entanto, o que vos escrevo é um mandamento novo – que é verdadeiro nele e em vós –, pois que as trevas passam e já brilha a luz verdadeira. 9Aquele que diz estar na luz, mas odeia o seu irmão, ainda está nas trevas. 10O que ama o seu irmão permanece na luz e não corre perigo de tropeçar. 11Mas o que odeia o seu irmão está nas trevas, caminha nas trevas e não sabe aonde vai, porque as trevas ofuscaram os seus olhos."
+    "referencia": "1Jo 2, 12-17",
+    "titulo": "Leitura da Primeira Carta de São João",
+    "texto": "12Eu vos escrevo, filhinhos: os vossos pecados foram perdoados por meio do seu nome. 13Eu vos escrevo, pais: vós conheceis aquele que é desde o princípio. Eu vos escrevo, jovens: vós vencestes o Maligno. 14Já vos escrevi, filhinhos: vós conheceis o Pai. Já vos escrevi, jovens: vós sois fortes, a Palavra de Deus permanece em vós e vencestes o Maligno. 15Não ameis o mundo, nem o que há no mundo. Se alguém ama o mundo, não está nele o amor do Pai. 16Porque tudo o que há no mundo – as paixões da natureza, a concupiscência dos olhos e a ostentação da riqueza – não vem do Pai, mas do mundo. 17Ora, o mundo passa, e também a sua concupiscência; mas aquele que faz a vontade de Deus permanece para sempre."
   },
   "segunda_leitura": null,
   "fonte": "https://liturgia.up.railway.app/v2/"
