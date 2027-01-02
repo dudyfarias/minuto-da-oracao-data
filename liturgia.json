@@ -1,28 +1,24 @@
 {
-  "date": "2027-01-01",
-  "data_extenso": "1 de janeiro de 2027",
-  "liturgia": "Santa Maria, Mãe de Deus, Solenidade",
+  "date": "2027-01-02",
+  "data_extenso": "2 de janeiro de 2027",
+  "liturgia": "Santos Basílio Magno e Gregório Nazianzeno, bispos e doutores da Igreja, Memória",
   "cor": "Branco",
   "evangelho": {
-    "referencia": "Lc 2, 16-21",
-    "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo Lucas",
-    "texto": "Naquele tempo, 16os pastores foram às pressas a Belém e encontraram Maria e José, e o recém-nascido deitado na manjedoura.17Tendo-o visto, contaram o que lhes fora dito sobre o menino. 18E todos os que ouviram os pastores ficaram maravilhados com aquilo que contavam.19Quanto a Maria, guardava todos esses fatos e meditava sobre eles em seu coração.20Os pastores voltaram, glorificando e louvando a Deus por tudo que tinham visto e ouvido, conforme lhes tinha sido dito. 21Quando se completaram os oito dias para a circuncisão do menino, deram-lhe o nome de Jesus, como fora chamado pelo anjo antes de ser concebido."
+    "referencia": "Jo 1, 19-28",
+    "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo João",
+    "texto": "19Este foi o testemunho de João quando os judeus enviaram de Jerusalém sacerdotes e levitas para perguntar: “Quem és tu?” 20João confessou e não negou. Confessou: “Eu não sou o Messias”. 21Eles perguntaram: “Quem és, então? És tu Elias?” João respondeu: “Não sou”. Eles perguntaram: “És o profeta?” Ele respondeu: “Não”. 22Perguntaram então: “Quem és, afinal? Temos que levar uma resposta para aqueles que nos enviaram. O que dizes de ti mesmo?” 23João declarou: “Eu sou a voz que grita no deserto: ‘Aplainai o caminho do Senhor’ – conforme disse o profeta Isaías”. 24Ora, os que tinham sido enviados pertenciam aos fariseus 25e perguntaram: “Por que então andas batizando se não és o Messias, nem Elias, nem o profeta?” 26João respondeu: “Eu batizo com água; mas no meio de vós está aquele que vós não conheceis 27e que vem depois de mim. Eu não mereço desamarrar a correia de suas sandálias”. 28Isso aconteceu em Betânia além do Jordão, onde João estava batizando."
   },
   "salmo": {
-    "referencia": "Sl 66",
+    "referencia": "Sl 97",
     "titulo": "",
-    "texto": "— Que Deus nos dê a sua graça e sua bênção, e sua face resplandeça sobre nós! Que na terra se conheça o seu caminho e a sua salvação por entre os povos.\n— Exulte de alegria a terra inteira, pois julgais o universo com justiça; os povos governais com retidão, e guiais, em toda a terra, as nações.\n— Que as nações vos glorifiquem, ó Senhor, que todas as nações vos glorifiquem! Que o Senhor e nosso Deus nos abençoe, e o respeitem os confins de toda a terra",
-    "refrao": "Que Deus nos dê a sua graça e sua bênção."
+    "texto": "— Cantai ao Senhor Deus um canto novo, porque ele fez prodígios! Sua mão e o seu braço forte e santo alcançaram-lhe a vitória.\n— O Senhor fez conhecer a salvação, e às nações, sua justiça; recordou o seu amor sempre fiel pela casa de Israel.\n— Os confins do universo contemplaram a salvação do nosso Deus. Aclamai o Senhor Deus, ó terra inteira, alegrai-vos e exultai",
+    "refrao": "Os confins do universo contemplaram a salvação do nosso Deus."
   },
   "primeira_leitura": {
-    "referencia": "Nm 6, 22-27",
-    "titulo": "Leitura do Livro dos Números",
-    "texto": "O Senhor falou a Moisés, dizendo: 23“Fala a Aarão e a seus filhos: Ao abençoar os filhos de Israel, dizei-lhes: 24‘O Senhor te abençoe e te guarde! 25O Senhor faça brilhar sobre ti a sua face, e se compadeça de ti! 26O Senhor volte para ti o seu rosto e te dê a paz!’ 27Assim invocarão o meu nome sobre os filhos de Israel, e eu os abençoarei”."
+    "referencia": "1Jo 2, 22-28",
+    "titulo": "Leitura da Primeira Carta de São João",
+    "texto": "Caríssimos: 22quem é mentiroso, senão aquele que nega que Jesus é o Cristo? O Anticristo é aquele que nega o Pai e o Filho. 23Todo aquele que nega o Filho também não possui o Pai. Quem confessa o Filho possui também o Pai. 24Permaneça dentro de vós aquilo que ouvistes desde o princípio. Se o que ouvistes desde o princípio permanecer em vós, permanecereis com o Filho e com o Pai. 25E esta é a promessa que ele nos fez: a vida eterna. 26Escrevo isto a respeito dos que procuram desencaminhar-vos. 27Quanto a vós mesmos, a unção que recebestes da parte de Jesus permanece convosco, e não tendes necessidade de que alguém vos ensine. A sua unção vos ensina tudo, e ela é verdadeira e não mentirosa. Por isso, conforme a unção de Jesus vos ensinou, permanecei nele. 28Então, agora, filhinhos, permanecei nele. Assim poderemos ter plena confiança, quando ele se manifestar, e não seremos vergonhosamente afastados dele, quando da sua vinda."
   },
-  "segunda_leitura": {
-    "referencia": "Gl 4, 4-7",
-    "titulo": "Leitura da Carta de São Paulo aos Gálatas",
-    "texto": "Irmãos: 4Quando se completou o tempo previsto, Deus enviou o seu Filho, nascido de uma mulher, nascido sujeito à Lei, 5a fim de resgatar os que eram sujeitos à Lei e para que todos recebêssemos a filiação adotiva. 6E porque sois filhos, Deus enviou aos nossos corações o Espírito do seu Filho, que clama: Abá — ó Pai! 7Assim, já não és escravo, mas filho; e, se és filho, és também herdeiro: tudo isso por graça de Deus."
-  },
+  "segunda_leitura": null,
   "fonte": "https://liturgia.up.railway.app/v2/"
 }
